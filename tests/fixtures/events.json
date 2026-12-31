@@ -1,0 +1,17 @@
+[
+  {"id": "test_deep", "type": "Feature",
+   "properties": {"time": 638000000000, "updated": 1000, "mag": 6.9, "magType": "mw", "place": "synthetic deep Vrancea", "status": "reviewed", "type": "earthquake", "ids": ",test_deep,"},
+   "geometry": {"type": "Point", "coordinates": [26.7, 45.8, 90.0]}},
+  {"id": "test_shallow", "type": "Feature",
+   "properties": {"time": 1500000000000, "updated": 1000, "mag": 4.2, "magType": "mb", "place": "synthetic shallow Vrancea", "status": "reviewed", "type": "earthquake", "ids": ",test_shallow,"},
+   "geometry": {"type": "Point", "coordinates": [26.9, 45.5, 15.0]}},
+  {"id": "test_outside", "type": "Feature",
+   "properties": {"time": 1600000000000, "updated": 1000, "mag": 4.0, "magType": "mb", "place": "synthetic elsewhere", "status": "reviewed", "type": "earthquake", "ids": ",test_outside,"},
+   "geometry": {"type": "Point", "coordinates": [22.0, 46.0, 10.0]}},
+  {"id": "test_no_mag", "type": "Feature",
+   "properties": {"time": 500000000000, "updated": 1000, "mag": null, "magType": null, "place": "synthetic without magnitude", "status": "reviewed", "type": "earthquake", "ids": ",test_no_mag,"},
+   "geometry": {"type": "Point", "coordinates": [26.6, 45.6, 33.0]}},
+  {"id": "test_blast", "type": "Feature",
+   "properties": {"time": 1700000000000, "updated": 1000, "mag": 2.1, "magType": "ml", "place": "synthetic blast", "status": "reviewed", "type": "quarry blast", "ids": ",test_blast,"},
+   "geometry": {"type": "Point", "coordinates": [23.0, 45.0, 0.0]}}
+]

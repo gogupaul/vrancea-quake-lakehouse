@@ -1,0 +1,21 @@
+# data and databases
+data/
+*.parquet
+*.duckdb
+*.duckdb.wal
+# secrets
+.env
+.env.*
+*.pem
+*.key
+# python and dbt
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+target/
+dbt_packages/
+logs/
+.user.yml
+.DS_Store

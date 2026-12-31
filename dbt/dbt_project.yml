@@ -1,0 +1,28 @@
+name: quake
+version: "1.0"
+profile: quake
+
+flags:
+  send_anonymous_usage_stats: false
+
+vars:
+  # Vrancea epicentral box (a choice made for this project, not an official limit).
+  vrancea_min_lat: 45.2
+  vrancea_max_lat: 46.2
+  vrancea_min_lon: 26.0
+  vrancea_max_lon: 27.5
+  # Events this deep inside the box belong to the intermediate-depth source.
+  intermediate_depth_km: 60
+  # Recurrence statistics start here: older small events are patchy in this catalogue.
+  recurrence_start: "1980-01-01"
+
+models:
+  quake:
+    staging:
+      +materialized: view
+    silver:
+      +materialized: table
+      +post-hook: "{{ export_parquet('silver') }}"
+    gold:
+      +materialized: table
+      +post-hook: "{{ export_parquet('gold') }}"

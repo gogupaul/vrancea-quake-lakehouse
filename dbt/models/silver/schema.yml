@@ -1,0 +1,41 @@
+models:
+  - name: silver_events
+    description: Data contract for consumers. The build fails if the shape changes.
+    config:
+      contract: {enforced: true}
+    columns:
+      - name: event_id
+        data_type: varchar
+        constraints: [{type: not_null}]
+        data_tests: [unique]
+      - name: event_time
+        data_type: timestamp
+        constraints: [{type: not_null}]
+      - name: updated_at
+        data_type: timestamp
+        constraints: [{type: not_null}]
+      - name: magnitude
+        data_type: double
+        constraints: [{type: not_null}]
+      - name: magnitude_type
+        data_type: varchar
+      - name: latitude
+        data_type: double
+        constraints: [{type: not_null}]
+      - name: longitude
+        data_type: double
+        constraints: [{type: not_null}]
+      - name: depth_km
+        data_type: double
+        constraints: [{type: not_null}]
+      - name: place
+        data_type: varchar
+      - name: status
+        data_type: varchar
+      - name: zone
+        data_type: varchar
+        constraints: [{type: not_null}]
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [vrancea_intermediate, vrancea_shallow, elsewhere]

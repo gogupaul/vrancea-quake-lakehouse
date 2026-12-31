@@ -1,0 +1,7 @@
+quake:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('QUAKE_DATA_DIR') }}/quake.duckdb"
+      threads: 1
