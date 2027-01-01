@@ -1,5 +1,7 @@
 # Vrancea earthquake lakehouse
 
+![Vrancea Quake Lakehouse: 92% of magnitude 4+ Vrancea earthquakes are 60 km or deeper](docs/banner.png)
+
 A small bronze / silver / gold pipeline over the [USGS FDSN event API](https://earthquake.usgs.gov/fdsnws/event/1/),
 focused on Romania's Vrancea seismic zone.
 
